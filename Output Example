@@ -1,0 +1,87 @@
+ Output
+ Main Menu
+=================================================
+         YERMARUS VILLAGE
+    DIGITAL SARPANCH ELECTION
+         VOTE IS OUR RIGHT
+=================================================
+1. Village Details
+2. Register
+3. Vote
+4. Display Result
+5. Admin Login
+6. Exit
+ Voter Registration
+=========== REGISTRATION ===========
+
+Enter Name : Deepak
+Enter Father's Name : Mallappa
+Enter Mobile Number : 9876543210
+Enter Aadhaar Number : 123456789012
+
+Enter Date of Birth
+Day : 15
+Month : 08
+Year : 2002
+
+Registration Successful!
+
+Voter ID : YER2026001
+Default Password : Deep2002
+```
+
+Voter Login
+Enter Voter ID : YER2026001
+Enter Password : Deep2002
+
+Login Successful!
+Welcome Deepak
+========== CANDIDATE LIST ==========
+
+1. BJP - Vishnu
+2. Congress - Mahesh
+3. Tractor Party - Hanumanthu
+4. Cycle Party - Venky
+5. NOTA
+```
+
+ Vote Cast Successfully
+
+Choose Candidate : 1
+
+Your vote has been cast successfully.
+Thank you for voting!
+
+Admin Login
+Enter Admin Username : admin
+Enter Admin Password : admin123
+
+Admin Login Successful.
+
+ View All Registered Voters
+
+Voter ID : YER2026001
+Name : Deepak
+Mobile : 9876543210
+Status : Voted
+
+Voter ID : YER2026002
+Name : Ramesh
+Mobile : 9988776655
+Status : Not Voted
+```
+
+ Final Result
+========== ELECTION RESULT ==========
+
+BJP - Vishnu              : 120 Votes
+Congress - Mahesh         : 95 Votes
+Tractor Party - Hanumanthu: 65 Votes
+Cycle Party - Venky       : 40 Votes
+NOTA                      : 08 Votes
+
+Winner : Vishnu (BJP)
+
+Congratulations!
+Vishnu is elected as the Sarpanch of Yermarus Village.
+```
